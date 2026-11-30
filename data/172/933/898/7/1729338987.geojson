@@ -15,6 +15,13 @@
     "lbl:longitude":174.600849,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6232390: \"Massey\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6232390"
+        }
+    ],
     "mps:latitude":-36.838467,
     "mps:longitude":174.600849,
     "mz:hierarchy_label":1,
@@ -91,6 +98,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6232390,
         "gp:id":22726675,
         "nz-linz:id":4119,
         "qs_pg:id":347222
@@ -117,7 +125,7 @@
         "eng",
         "mri"
     ],
-    "wof:lastmodified":1617130919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Massey",
     "wof:parent_id":1729238453,
     "wof:placetype":"locality",

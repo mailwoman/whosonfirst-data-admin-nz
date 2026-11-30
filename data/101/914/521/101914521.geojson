@@ -16,6 +16,20 @@
     "lbl:longitude":172.632707,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101914521 name=The Most English City outside England language=eng privateuse=colloquial: \"These are slogans describing the city rather than names anyone addresses mail to, and 'The Garden City' would match many other places.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101914521 name=The Garden City of the Plains language=eng privateuse=colloquial: \"These are slogans describing the city rather than names anyone addresses mail to, and 'The Garden City' would match many other places.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101914521 name=The Garden City language=eng privateuse=colloquial: \"These are slogans describing the city rather than names anyone addresses mail to, and 'The Garden City' would match many other places.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":-43.529685,
     "mps:longitude":172.632707,
     "mz:hierarchy_label":1,
@@ -102,11 +116,6 @@
     ],
     "name:ell_x_preferred":[
         "\u039a\u03c1\u03ac\u03b9\u03c3\u03c4\u03c4\u03c3\u03b5\u03c1\u03c4\u03c2"
-    ],
-    "name:eng_x_colloquial":[
-        "The Garden City",
-        "The Garden City of the Plains",
-        "The Most English City outside England"
     ],
     "name:eng_x_preferred":[
         "Christchurch"
@@ -466,7 +475,7 @@
         "eng",
         "mri"
     ],
-    "wof:lastmodified":1690850071,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Christchurch",
     "wof:parent_id":1729238507,

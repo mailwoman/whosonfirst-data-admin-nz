@@ -18,6 +18,13 @@
     "lbl:longitude":173.285428,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2186280: \"Nelson\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2186280"
+        }
+    ],
     "mps:latitude":-41.274733,
     "mps:longitude":173.285444,
     "mz:hierarchy_label":1,
@@ -348,7 +355,7 @@
     ],
     "wof:concordances":{
         "fct:id":"020df9a4-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2184360,
+        "gn:id":2186280,
         "gp:id":2350200,
         "nz-linz:id":8804,
         "qs_pg:id":1159790,
@@ -383,7 +390,7 @@
         "eng",
         "mri"
     ],
-    "wof:lastmodified":1690850032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nelson",
     "wof:parent_id":1729238513,
     "wof:placetype":"locality",
